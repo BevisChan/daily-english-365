@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#14243d">
+<title>Daily English 365｜每日商务英语</title>
+<style>
+:root{--navy:#14243d;--blue:#3868d9;--bg:#f4f6fa;--ink:#1b2638;--muted:#738096;--line:#e5eaf1;--green:#16845f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.app{max-width:560px;margin:auto;min-height:100vh}.hero{background:linear-gradient(145deg,#14243d,#263f65);color:#fff;padding:25px 20px 24px;border-radius:0 0 25px 25px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#d2dced}.brand{font-size:15px;font-weight:800;letter-spacing:.5px;color:white}.daypill{border:1px solid #63748d;padding:7px 10px;border-radius:30px}
+h1{font-size:27px;line-height:1.25;margin:25px 0 7px}.sub{font-size:13px;color:#c8d3e3;margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:21px}.stat{background:#ffffff14;border:1px solid #ffffff18;border-radius:13px;padding:11px}.stat b{display:block;font-size:21px}.stat span{font-size:11px;color:#c8d3e3}
+main{padding:17px 14px}.rowhead{display:flex;justify-content:space-between;align-items:center;margin:5px 2px 12px}.rowhead h2{font-size:17px;margin:0}.muted{font-size:12px;color:var(--muted)}.progress{height:6px;border-radius:10px;background:#e5eaf2;overflow:hidden;margin:9px 0 15px}.bar{height:100%;width:0;background:var(--blue);transition:width .2s}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;box-shadow:0 3px 14px #182b4708}
+.tag{font-size:10px;font-weight:700;letter-spacing:.4px;color:#4769a9;background:#eef3ff;border-radius:20px;padding:5px 8px}.word{font-size:25px;font-weight:800;margin:11px 0 2px;overflow-wrap:anywhere}.meaning{font-weight:650;font-size:14px;margin:8px 0}.example{font-size:14px;line-height:1.5;margin:0 0 4px;color:#29364b}.translation{font-size:12px;color:var(--muted)}
+.btns{display:flex;gap:8px;margin-top:13px}.btn{border:0;border-radius:11px;padding:11px 13px;font-size:13px;font-weight:700;cursor:pointer}.primary{background:var(--blue);color:white;flex:1}.soft{background:#edf2fb;color:#35568f}.outline{background:white;border:1px solid var(--line);color:#526078}
+.phrase{font-size:19px;line-height:1.45;font-weight:750;margin:12px 0 8px}.cn{font-size:13px;color:var(--muted);line-height:1.5}.tip{background:#f0f5ff;border:1px solid #e1eaff;border-radius:13px;padding:13px;margin-top:13px;font-size:13px;line-height:1.55;color:#465a7c}
+.panel{display:none}.panel.active{display:block}.nav{position:fixed;bottom:0;left:0;right:0;background:#fffffff2;backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:8px 0 calc(8px + env(safe-area-inset-bottom));z-index:5}.navin{max-width:560px;margin:auto;display:flex;justify-content:space-around}.nav button{background:none;color:#8792a5;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:3px 22px}.nav button b{font-size:18px}.nav button.active{color:var(--blue);font-weight:800}
+.option{display:block;width:100%;text-align:left;padding:13px;border-radius:12px;border:1px solid var(--line);background:#f8f9fc;margin:8px 0;font-size:14px;color:var(--ink)}.option.good{background:#eefaf4;border-color:#6cbd98}.option.bad{background:#fff1f1;border-color:#dc9999}.feedback{font-size:13px;min-height:20px;color:var(--green);margin-top:8px}
+.history{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:12px 0;font-size:13px}.empty{text-align:center;color:var(--muted);font-size:13px;padding:25px 5px}
+select{padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);font-size:13px}
+.smallnote{text-align:center;color:#9aa4b3;font-size:11px;line-height:1.5;padding:8px 6px 15px}
+
+.pron-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:11px;padding:10px 11px;background:#f7f9fd;border:1px solid #edf0f5;border-radius:12px}
+.ipa{font-size:14px;font-weight:650;color:#38527d;letter-spacing:.2px}
+.pron-label{font-size:10px;color:#8792a5}
+.pron-audios{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}
+.pron-audios audio{height:34px;width:145px;max-width:100%}
+.pron-loading{font-size:11px;color:#8792a5}.speak-btn{border:0;border-radius:9px;background:#eaf0ff;color:#3159a5;padding:8px 11px;font-size:12px;font-weight:700}.advance-note{font-size:12px;color:#16845f;margin-top:9px;min-height:18px}
+
+</style>
+</head>
+<body>
+<div class="app">
+<header class="hero">
+ <div class="top"><div class="brand">✦ DAILY ENGLISH 365</div><div class="daypill">学习计划 · 365天</div></div>
+ <h1>每天1分钟，<br>把英语真正用起来</h1>
+ <p class="sub">IT基础设施 · AI · 客户沟通 · 商务销售</p>
+ <div class="stats">
+  <div class="stat"><b id="learned">0</b><span>掌握单词</span></div>
+  <div class="stat"><b id="days">0</b><span>打卡天数</span></div>
+  <div class="stat"><b id="streak">0</b><span>连续学习</span></div>
+ </div>
+</header>
+<main>
+<section id="today" class="panel active">
+ <div class="rowhead"><h2>今日课程</h2><select id="daySelect" aria-label="选择学习日"><option value="1">第 1 天</option></select></div>
+ <div class="muted" id="weekTitle">第 1 周 · 基础自我介绍</div>
+ <div class="progress"><div class="bar" id="bar"></div></div>
+ <div id="words">
+  <div class="card"><span class="tag">WORD 01</span><div class="word">introduce</div><div class="meaning">介绍</div><div class="pron-row"><div><div class="pron-label">美式音标 / IPA</div><div class="ipa">/ˌɪntrəˈduːs/</div></div><div class="pron-audios"></div><span class="pron-loading">页面脚本未启动时仍可查看课程内容</span></div><p class="example">Let me introduce our team.</p><div class="translation">让我介绍一下我们的团队。</div></div>
+  <div class="card"><span class="tag">WORD 02</span><div class="word">experience</div><div class="meaning">经验</div><div class="pron-row"><div><div class="pron-label">美式音标 / IPA</div><div class="ipa">/ɪkˈspɪriəns/</div></div><div class="pron-audios"></div><span class="pron-loading">页面脚本未启动时仍可查看课程内容</span></div><p class="example">We have experience in this industry.</p><div class="translation">我们在这个行业有经验。</div></div>
+  <div class="card"><span class="tag">WORD 03</span><div class="word">responsible</div><div class="meaning">负责的</div><div class="pron-row"><div><div class="pron-label">美式音标 / IPA</div><div class="ipa">/rɪˈspɑːnsəbəl/</div></div><div class="pron-audios"></div><span class="pron-loading">页面脚本未启动时仍可查看课程内容</span></div><p class="example">I am responsible for this account.</p><div class="translation">我负责这个客户。</div></div>
+</div>
+ <div class="rowhead" style="margin-top:20px"><h2>今天开口说</h2><span class="muted">练习3遍</span></div>
+ <div class="card">
+  <span class="tag">BUSINESS SPEAKING</span>
+  <div class="phrase" id="phrase">Let me introduce our team.</div>
+  <div class="cn" id="phraseCn">让我介绍一下我们的团队。</div>
+  <div class="tip"><b>开口挑战</b><br><span id="challenge">把 our team 换成 our solution，再说一遍。</span></div>
+  <div class="btns"><button class="btn soft" onclick="copyPhrase()">复制英文句子</button><button class="btn primary" onclick="markPhrase()">我已开口练习 ✓</button></div>
+ </div>
+ <div class="card">
+  <div class="rowhead"><h2>完成今天的学习</h2><span class="muted">约60秒</span></div>
+  <button id="finish" class="btn primary" style="width:100%" onclick="finishDay()">完成今日打卡 ✓</button><div id="advanceNote" class="advance-note" aria-live="polite"></div>
+ </div>
+</section>
+<section id="review" class="panel">
+ <div class="rowhead"><h2>单词小测验</h2><span class="muted">快速回忆</span></div>
+ <div class="card"><span class="tag">QUICK REVIEW</span><h2 id="quizWord" style="font-size:24px;margin:16px 0 4px"></h2><div class="muted">请选择正确的中文意思</div><div id="options"></div><div id="feedback" class="feedback"></div><button class="btn primary" style="width:100%;margin-top:10px" onclick="nextQuiz()">下一题 →</button></div>
+</section>
+<section id="record" class="panel">
+ <div class="rowhead"><h2>学习记录</h2><span class="muted">保存在本机</span></div>
+ <div class="card"><div class="stats" style="margin:0">
+  <div class="stat" style="background:#f0f4fb;color:#1b2638;border:0"><b id="rDays">0</b><span style="color:#738096">打卡天数</span></div>
+  <div class="stat" style="background:#f0f4fb;color:#1b2638;border:0"><b id="rWords">0</b><span style="color:#738096">掌握单词</span></div>
+  <div class="stat" style="background:#f0f4fb;color:#1b2638;border:0"><b id="rPhrases">0</b><span style="color:#738096">口语练习</span></div>
+ </div></div>
+ <div class="card"><h3 style="font-size:15px;margin:0 0 5px">最近打卡</h3><div id="history"></div></div>
+ <div class="smallnote">音标由免费在线词典查询；发音优先使用词典录音，没有录音时尝试 Google 免费网页朗读。部分专业缩写可能没有标准音标。学习记录保存在当前 iPhone 浏览器中。清理网站数据或更换设备后，记录可能丢失；目前不需要注册账号。</div>
+</section>
+</main>
+<nav class="nav"><div class="navin">
+ <button class="active" onclick="showPanel('today',this)"><b>📘</b>今日学习</button>
+ <button onclick="showPanel('review',this)"><b>🧠</b>单词复习</button>
+ <button onclick="showPanel('record',this)"><b>📈</b>学习记录</button>
+</div></nav>
+</div>
+<script>
+const COURSE = {"weeks": ["基础自我介绍", "日常寒暄与建立关系", "介绍公司与团队", "客户需求挖掘", "提问与澄清需求", "会议安排与时间管理", "会议表达与跟进", "客户拜访与开场", "产品介绍基础", "服务器基础", "CPU与计算性能", "内存与存储", "数据中心与机房", "虚拟化基础", "私有云与混合云", "超融合与基础架构", "网络基础", "网络安全基础", "API与API Gateway", "AI基础设施", "GPU与AI服务器", "大模型与AI应用", "AI Agent与自动化", "制造业数字化", "半导体行业沟通", "PCB与电子制造", "医药与生命科学行业", "方案架构与技术交流", "性能与可用性", "业务连续性与灾备", "项目计划与交付", "项目风险与问题处理", "报价与商务条件", "预算与成本控制", "TCO与ROI", "价值销售与竞争分析", "客户异议处理", "谈判与让步", "渠道合作与生态伙伴", "联合拜访与商机管理", "销售预测与Pipeline", "邮件与书面沟通", "英文演示与讲故事", "高层沟通与战略讨论", "跨文化沟通", "客户成功与续约", "冲突处理与困难对话", "复盘与总结", "复杂方案表达", "综合销售情景演练", "年度复习：客户沟通", "年度复习：技术方案"], "vocab": [["introduce", "介绍", "Let me introduce our team.", "让我介绍一下我们的团队。"], ["experience", "经验", "We have experience in this industry.", "我们在这个行业有经验。"], ["responsible", "负责的", "I am responsible for this account.", "我负责这个客户。"], ["business", "业务", "I'd like to understand your business.", "我想了解贵公司的业务。"], ["customer", "客户", "Our customer is looking for a solution.", "我们的客户正在寻找解决方案。"], ["partner", "合作伙伴", "We work closely with our partners.", "我们与合作伙伴紧密合作。"], ["team", "团队", "I will check with my team.", "我会和团队确认。"], ["opportunity", "机会", "This is a good opportunity for us.", "这对我们来说是一个好机会。"], ["requirement", "需求；要求", "Could you share your requirements?", "您能分享一下需求吗？"], ["priority", "优先事项", "What is your top priority?", "您最优先考虑什么？"], ["challenge", "挑战；难题", "What is your biggest challenge?", "您目前最大的挑战是什么？"], ["expectation", "期望", "Let's clarify your expectations.", "我们来明确一下您的期望。"], ["budget", "预算", "Do you have a budget in mind?", "您目前有预算范围吗？"], ["timeline", "时间计划", "What is your expected timeline?", "您期望的时间计划是什么？"], ["scope", "范围", "Let's confirm the project scope.", "我们来确认项目范围。"], ["confirm", "确认", "I'll confirm the details by email.", "我会通过邮件确认细节。"], ["clarify", "澄清；说明", "Could you clarify this point?", "您能说明一下这一点吗？"], ["recommend", "推荐", "I'd recommend this approach.", "我会推荐这种做法。"], ["solution", "解决方案", "We can provide a complete solution.", "我们可以提供完整解决方案。"], ["proposal", "方案；提案", "I'll send you our proposal.", "我会把我们的方案发给您。"], ["architecture", "架构", "Let's review the architecture.", "我们来评审一下架构。"], ["infrastructure", "基础设施", "We help customers modernize their IT infrastructure.", "我们帮助客户升级 IT 基础设施。"], ["server", "服务器", "The server supports this workload.", "这台服务器支持这类工作负载。"], ["processor", "处理器", "The processor delivers strong performance.", "这款处理器性能出色。"], ["memory", "内存", "The system needs more memory.", "这个系统需要更多内存。"], ["storage", "存储", "We can expand the storage capacity.", "我们可以扩展存储容量。"], ["capacity", "容量", "We need to check the capacity.", "我们需要检查容量。"], ["workload", "工作负载", "This workload requires high performance.", "这个工作负载需要高性能。"], ["performance", "性能；表现", "We need to improve performance.", "我们需要提升性能。"], ["reliable", "可靠的", "We need a reliable platform.", "我们需要一个可靠的平台。"], ["availability", "可用性", "High availability is important.", "高可用性很重要。"], ["scalable", "可扩展的", "The platform is scalable.", "这个平台具备可扩展性。"], ["virtualization", "虚拟化", "Virtualization improves resource utilization.", "虚拟化能提高资源利用率。"], ["workload migration", "工作负载迁移", "We can help with workload migration.", "我们可以协助进行工作负载迁移。"], ["private cloud", "私有云", "The customer is considering a private cloud.", "客户正在考虑私有云。"], ["hybrid cloud", "混合云", "A hybrid cloud offers more flexibility.", "混合云提供更高的灵活性。"], ["backup", "备份", "We need to review the backup policy.", "我们需要检查备份策略。"], ["disaster recovery", "灾难恢复", "Disaster recovery is part of the plan.", "灾难恢复是计划的一部分。"], ["network", "网络", "The application depends on the network.", "这个应用依赖网络。"], ["security", "安全", "Security is a key requirement.", "安全是关键需求。"], ["threat", "威胁", "We need to understand the security threats.", "我们需要了解安全威胁。"], ["gateway", "网关", "The API gateway manages API traffic.", "API 网关负责管理 API 流量。"], ["API", "应用程序接口", "The application connects through an API.", "这个应用通过 API 连接。"], ["integration", "集成", "We can support system integration.", "我们可以支持系统集成。"], ["automation", "自动化", "Automation can reduce manual work.", "自动化可以减少人工工作。"], ["artificial intelligence", "人工智能", "Artificial intelligence is changing the industry.", "人工智能正在改变这个行业。"], ["AI infrastructure", "AI基础设施", "AI infrastructure requires careful planning.", "AI 基础设施需要周密规划。"], ["GPU", "图形处理器", "The workload requires powerful GPUs.", "这个工作负载需要强大的 GPU。"], ["model", "模型", "The model needs high-quality data.", "模型需要高质量的数据。"], ["inference", "推理", "Inference performance affects user experience.", "推理性能会影响用户体验。"], ["training", "训练", "Model training requires computing resources.", "模型训练需要计算资源。"], ["agent", "智能体", "An AI agent can automate a workflow.", "AI Agent 可以自动化一个工作流程。"], ["data", "数据", "Data quality is very important.", "数据质量非常重要。"], ["latency", "延迟", "We need to reduce latency.", "我们需要降低延迟。"], ["throughput", "吞吐量", "The system needs higher throughput.", "系统需要更高的吞吐量。"], ["efficiency", "效率", "This design improves efficiency.", "这个设计提高了效率。"], ["manufacturing", "制造业", "We work with customers in manufacturing.", "我们服务制造业客户。"], ["semiconductor", "半导体", "The semiconductor industry is highly competitive.", "半导体行业竞争非常激烈。"], ["PCB", "印制电路板", "PCB manufacturers need stable production systems.", "PCB 制造商需要稳定的生产系统。"], ["pharmaceutical", "制药的", "Pharmaceutical companies have strict requirements.", "制药企业有严格的要求。"], ["production", "生产", "Production systems must be reliable.", "生产系统必须可靠。"], ["quality", "质量", "Quality control is essential.", "质量控制至关重要。"], ["compliance", "合规", "The solution must meet compliance requirements.", "该方案必须满足合规要求。"], ["deployment", "部署", "We can support the deployment.", "我们可以支持部署。"], ["implementation", "实施", "The implementation will take several weeks.", "实施需要几周时间。"], ["migration", "迁移", "We need a migration plan.", "我们需要一份迁移计划。"], ["schedule", "进度；日程", "Are we still on schedule?", "我们的进度仍按计划进行吗？"], ["milestone", "里程碑", "We have reached an important milestone.", "我们已经达到一个重要里程碑。"], ["deliverable", "交付成果", "Let's review the project deliverables.", "我们来检查项目交付成果。"], ["risk", "风险", "We should discuss the main risks.", "我们应该讨论主要风险。"], ["issue", "问题", "Our team is working on this issue.", "我们的团队正在处理这个问题。"], ["resolve", "解决", "We will resolve the issue as soon as possible.", "我们会尽快解决这个问题。"], ["support", "支持；协助", "Our support team is available 24/7.", "我们的支持团队全天候提供服务。"], ["maintenance", "维护", "The system requires regular maintenance.", "系统需要定期维护。"], ["upgrade", "升级", "The customer plans to upgrade the platform.", "客户计划升级平台。"], ["quote", "报价", "I'll prepare a quote for you.", "我会为您准备报价。"], ["pricing", "定价", "Let's discuss the pricing.", "我们来讨论定价。"], ["discount", "折扣", "We may be able to offer a discount.", "我们或许可以提供折扣。"], ["cost", "成本", "We need to reduce the total cost.", "我们需要降低总成本。"], ["investment", "投资", "This is a long-term investment.", "这是一项长期投资。"], ["return on investment", "投资回报率", "Let's calculate the return on investment.", "我们来计算投资回报率。"], ["total cost of ownership", "总体拥有成本", "We should compare the total cost of ownership.", "我们应该比较总体拥有成本。"], ["value", "价值", "Let's focus on business value.", "我们把重点放在业务价值上。"], ["benefit", "收益；好处", "What are the key benefits?", "主要收益是什么？"], [" 경쟁", "竞争", "We need to understand the competition.", "我们需要了解竞争情况。"], ["differentiate", "差异化", "How can we differentiate our solution?", "我们如何让方案形成差异化？"], ["alternative", "替代方案", "We can also consider an alternative.", "我们也可以考虑替代方案。"], ["negotiate", "谈判", "We are ready to negotiate.", "我们愿意进行谈判。"], ["agreement", "协议；一致", "We need to reach an agreement.", "我们需要达成一致。"], ["contract", "合同", "The contract is under review.", "合同正在审核中。"], ["commercial", "商务的", "Let's review the commercial terms.", "我们来审查商务条款。"], ["forecast", "预测", "The sales forecast looks positive.", "销售预测看起来不错。"], ["pipeline", "销售商机管道", "We need to review the sales pipeline.", "我们需要检查销售商机管道。"], ["lead", "潜在客户；线索", "This lead came from our partner.", "这个销售线索来自合作伙伴。"], ["deal", "交易；项目", "We are working on a strategic deal.", "我们正在推进一个战略项目。"], ["close", "成交；关闭", "We hope to close the deal this quarter.", "我们希望本季度完成交易。"], ["follow up", "跟进", "I'll follow up with you next week.", "我下周会跟进您。"], ["update", "更新；进展", "Could you give us an update?", "您能给我们一个最新进展吗？"], ["feedback", "反馈", "Thank you for your feedback.", "感谢您的反馈。"], ["discuss", "讨论", "Let's discuss the next steps.", "我们来讨论下一步。"], ["present", "介绍；展示", "I'd like to present our solution.", "我想介绍我们的解决方案。"], ["demonstrate", "演示", "We can demonstrate the product.", "我们可以演示这款产品。"], ["agenda", "议程", "Let's go through today's agenda.", "我们来过一下今天的议程。"], ["attendee", "参会者", "I'll share the list of attendees.", "我会分享参会者名单。"], ["minutes", "会议纪要", "I'll send the meeting minutes.", "我会发送会议纪要。"], ["action item", "行动事项", "Let's confirm the action items.", "我们来确认行动事项。"], ["available", "有空的；可用的", "Are you available tomorrow?", "您明天有空吗？"], ["reschedule", "重新安排时间", "Can we reschedule the meeting?", "我们可以重新安排会议吗？"], ["appreciate", "感谢；重视", "I appreciate your time.", "感谢您抽出时间。"], ["understand", "理解", "I understand your concern.", "我理解您的顾虑。"], ["concern", "顾虑；关注点", "That's a valid concern.", "这是一个合理的顾虑。"], ["however", "然而", "However, there is another option.", "不过，还有另一种选择。"], ["therefore", "因此", "Therefore, we recommend this design.", "因此，我们建议采用这个设计。"], ["approach", "方法；方案", "Let's take a different approach.", "我们换一种方法。"], ["specific", "具体的", "Could you be more specific?", "您能说得更具体一些吗？"], ["overall", "整体的", "Overall, the results are positive.", "总体而言，结果是积极的。"], ["improve", "改善；提升", "We need to improve our solution.", "我们需要改进我们的解决方案。"], ["reduce", "降低；减少", "This approach can reduce costs.", "这种方法可以降低成本。"], ["increase", "增加；提高", "We expect demand to increase.", "我们预计需求会增加。"], ["expand", "扩展", "The customer plans to expand the data center.", "客户计划扩展数据中心。"], ["replace", "替换", "They want to replace the legacy system.", "他们想替换旧系统。"], ["adopt", "采用", "More companies are adopting AI.", "越来越多公司正在采用 AI。"], ["evaluate", "评估", "We need time to evaluate the options.", "我们需要时间评估这些选项。"], ["compare", "比较", "Let's compare the two solutions.", "我们来比较这两个方案。"], ["select", "选择", "The customer will select a vendor.", "客户将选择一家供应商。"], ["approve", "批准", "The budget has been approved.", "预算已经获批。"], ["delay", "延迟", "The project may face a delay.", "项目可能会延期。"], ["on time", "按时", "We will deliver the project on time.", "我们会按时交付项目。"], ["urgent", "紧急的", "This is an urgent request.", "这是一个紧急请求。"], ["critical", "关键的；严重的", "This is a critical business system.", "这是一个关键业务系统。"], ["flexible", "灵活的", "We can offer a flexible solution.", "我们可以提供灵活的解决方案。"], ["secure", "安全的", "We need a secure environment.", "我们需要一个安全的环境。"], ["complex", "复杂的", "This is a complex project.", "这是一个复杂的项目。"], ["simple", "简单的", "Let's keep the design simple.", "我们让设计保持简单。"], ["practical", "实际可行的", "We need a practical solution.", "我们需要一个切实可行的方案。"], ["long-term", "长期的", "We want to build a long-term partnership.", "我们希望建立长期合作关系。"], ["short-term", "短期的", "Let's discuss the short-term priorities.", "我们来讨论短期优先事项。"], ["regional", "区域的", "I manage the regional business.", "我负责区域业务。"], ["global", "全球的", "This is a global project.", "这是一个全球项目。"], ["ecosystem", "生态系统", "We are building a partner ecosystem.", "我们正在建设合作伙伴生态。"], ["distribution", "分销", "Our distribution partner can support the project.", "我们的分销伙伴可以支持这个项目。"], ["reseller", "经销商", "We work with local resellers.", "我们与本地经销商合作。"], ["enablement", "赋能；培训支持", "We provide sales enablement for partners.", "我们为合作伙伴提供销售赋能。"], ["joint", "联合的", "We can arrange a joint customer visit.", "我们可以安排联合客户拜访。"], ["relationship", "关系", "Building trust takes time.", "建立信任需要时间。"], ["trust", "信任", "Trust is the foundation of partnership.", "信任是合作的基础。"], ["commitment", "承诺；投入", "We appreciate your commitment.", "感谢您的投入。"], ["strategy", "战略", "Let's align on the strategy.", "我们来统一战略方向。"], ["objective", "目标", "What is the main objective?", "主要目标是什么？"], ["result", "结果", "We are focused on business results.", "我们关注业务成果。"], ["success", "成功", "Customer success is our priority.", "客户成功是我们的首要任务。"], ["satisfaction", "满意度", "Customer satisfaction matters.", "客户满意度很重要。"], ["renewal", "续约", "We should start the renewal discussion early.", "我们应该尽早开始续约讨论。"], ["adoption", "采用；使用", "We want to increase user adoption.", "我们希望提高用户采用率。"], ["usage", "使用情况", "Let's review the usage data.", "我们来检查使用数据。"], ["insight", "洞察", "The data gives us useful insights.", "这些数据给了我们有价值的洞察。"], ["recommendation", "建议", "Here is our recommendation.", "这是我们的建议。"], ["executive", "高管的；高管", "We need executive alignment.", "我们需要获得高层共识。"], ["stakeholder", "利益相关者", "Let's identify the key stakeholders.", "我们来识别关键利益相关者。"], ["decision", "决策", "Who is the decision-maker?", "谁是决策者？"], ["decision-making", "决策", "We can support the decision-making process.", "我们可以支持决策过程。"], ["trade-off", "权衡", "There is a trade-off between cost and performance.", "成本和性能之间需要权衡。"], ["benchmark", "基准；基准测试", "We need a performance benchmark.", "我们需要性能基准测试。"], ["specification", "规格；规范", "Let's check the technical specifications.", "我们来检查技术规格。"], ["compatibility", "兼容性", "We need to verify compatibility.", "我们需要验证兼容性。"], ["configuration", "配置", "I'll review the server configuration.", "我会检查服务器配置。"], ["rack", "机架", "The servers will be installed in the rack.", "服务器将安装在机架中。"], ["power", "电力；功耗", "We need to consider power consumption.", "我们需要考虑功耗。"], ["cooling", "散热；冷却", "Cooling is important in the data center.", "数据中心的散热很重要。"], ["density", "密度", "The new design offers higher compute density.", "新设计提供更高的计算密度。"], ["cluster", "集群", "The application runs on a cluster.", "应用运行在一个集群上。"], ["container", "容器", "The team is adopting containers.", "团队正在采用容器技术。"], ["Kubernetes", "Kubernetes", "Kubernetes helps manage containerized applications.", "Kubernetes 有助于管理容器化应用。"], ["database", "数据库", "The database needs more storage.", "数据库需要更多存储空间。"], ["application", "应用程序", "The application is business-critical.", "这个应用程序对业务至关重要。"], ["platform", "平台", "We provide an integrated platform.", "我们提供一体化平台。"], ["endpoint", "端点", "Endpoint security protects user devices.", "终端安全保护用户设备。"], ["identity", "身份", "Identity management is essential.", "身份管理至关重要。"], ["access", "访问；权限", "We need to control access.", "我们需要控制访问权限。"], ["policy", "策略", "The security policy needs an update.", "安全策略需要更新。"], ["governance", "治理", "Data governance is a key topic.", "数据治理是一个关键议题。"], ["comprehensive", "全面的", "We offer a comprehensive solution.", "我们提供全面的解决方案。"], ["seamless", "无缝的", "We aim for seamless integration.", "我们的目标是实现无缝集成。"], ["sustainable", "可持续的", "We need a sustainable business model.", "我们需要一个可持续的商业模式。"], ["competitive", "有竞争力的", "We need to stay competitive.", "我们需要保持竞争力。"], ["different", "不同的", "There are a few important differences.", "这里有几个重要区别。"], ["similar", "相似的", "The two products have similar features.", "这两款产品有相似的功能。"], ["focus", "重点；专注", "Let's focus on the business outcome.", "我们聚焦业务成果。"], ["opinion", "观点", "What's your opinion on this approach?", "您对这个方法有什么看法？"], ["suggest", "建议", "I'd suggest starting with a pilot.", "我建议先从试点开始。"], ["pilot", "试点", "We can run a pilot project first.", "我们可以先开展试点项目。"], ["phase", "阶段", "We can deliver the project in phases.", "我们可以分阶段交付项目。"], ["resource", "资源", "We need to allocate the right resources.", "我们需要分配合适的资源。"], ["ownership", "责任归属", "Let's clarify ownership for each task.", "我们来明确每项任务的责任人。"], ["coordinate", "协调", "I'll coordinate with the technical team.", "我会和技术团队协调。"], ["communicate", "沟通", "We should communicate the changes clearly.", "我们应该清楚地沟通这些变化。"], ["inform", "告知", "Please inform us of any changes.", "如有变化，请告知我们。"], ["notify", "通知", "We'll notify you once it's ready.", "准备好后我们会通知您。"], ["prepare", "准备", "I'll prepare the presentation.", "我会准备演示材料。"], ["review", "审查；回顾", "Let's review the proposal together.", "我们一起审查这份方案。"], ["complete", "完成", "We expect to complete the work this month.", "我们预计本月完成这项工作。"], ["achieve", "实现；达成", "We can achieve the target together.", "我们可以一起实现目标。"], ["maintain", "维持；维护", "We need to maintain service quality.", "我们需要保持服务质量。"], ["monitor", "监控", "We monitor system performance.", "我们监控系统性能。"], ["optimize", "优化", "We can optimize resource utilization.", "我们可以优化资源利用率。"], ["utilization", "利用率", "Resource utilization is currently low.", "目前资源利用率较低。"], ["downtime", "停机时间", "We want to minimize downtime.", "我们希望尽量减少停机时间。"], ["incident", "事件；故障事件", "The team responded to the incident.", "团队响应了这起故障事件。"], ["root cause", "根本原因", "We are investigating the root cause.", "我们正在调查根本原因。"], ["escalate", "升级处理", "I'll escalate this issue to the manager.", "我会将这个问题升级给经理处理。"], ["prevent", "预防", "We need to prevent future issues.", "我们需要预防未来的问题。"], ["protect", "保护", "The solution helps protect critical data.", "该方案有助于保护关键数据。"], ["recover", "恢复", "We can recover the system quickly.", "我们可以快速恢复系统。"], ["estimate", "估算", "Can you provide an estimate?", "您能提供一个估算吗？"], ["accurate", "准确的", "We need accurate information.", "我们需要准确的信息。"], ["roughly", "大约", "The project will take roughly two months.", "项目大约需要两个月。"], ["approximately", "大约", "There are approximately 100 users.", "大约有100名用户。"], ["nearly", "几乎；将近", "We are nearly ready.", "我们几乎准备好了。"], ["at least", "至少", "We need at least two servers.", "我们至少需要两台服务器。"], ["in advance", "提前", "Please let us know in advance.", "请提前告知我们。"], ["as soon as possible", "尽快", "We'll get back to you as soon as possible.", "我们会尽快回复您。"], ["in terms of", "就……而言", "In terms of performance, this option is better.", "就性能而言，这个选项更好。"], ["based on", "基于", "Based on your requirements, we recommend this design.", "基于您的需求，我们建议采用这个设计。"], ["compared with", "与……相比", "Compared with the old system, this is more efficient.", "与旧系统相比，这个系统效率更高。"], ["instead of", "而不是", "We can use software instead of adding hardware.", "我们可以使用软件，而不是增加硬件。"], ["for example", "例如", "For example, we can start with one application.", "例如，我们可以先从一个应用开始。"], ["on the other hand", "另一方面", "On the other hand, we need to consider the cost.", "另一方面，我们需要考虑成本。"], ["make sure", "确保", "Let's make sure everyone is aligned.", "我们确保大家达成共识。"], ["take into account", "考虑到", "We need to take power consumption into account.", "我们需要把功耗考虑进去。"], ["be responsible for", "负责", "Who will be responsible for the deployment?", "谁负责部署？"], ["be involved in", "参与", "Our engineers will be involved in the project.", "我们的工程师会参与这个项目。"], ["work closely with", "与……紧密合作", "We work closely with the customer team.", "我们与客户团队紧密合作。"], ["move forward", "推进", "Let's move forward with the next step.", "我们推进下一步工作。"], ["keep in touch", "保持联系", "Let's keep in touch.", "我们保持联系。"], ["look forward to", "期待", "I look forward to working with you.", "期待与您合作。"]]};
+const key='dailyEnglish365_v1';
+let state;
+try{state=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){state={}}
+state.learned=state.learned||{};state.completed=state.completed||{};state.phrases=state.phrases||{};
+let day=Number(state.currentDay)||1;
+const $=id=>document.getElementById(id);
+const daySelect=$('daySelect');
+for(let i=1;i<=365;i++){let o=document.createElement('option');o.value=i;o.textContent='第 '+i+' 天';daySelect.appendChild(o)}
+daySelect.value=day;
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){} updateStats()}
+function getLesson(n){
+ const week=Math.min(51,Math.floor((n-1)/7)), d=(n-1)%7, theme=COURSE.weeks[week];
+ const pool=COURSE.vocab;
+ // Select a rotating set of terms, revisiting vocabulary deliberately for retention.
+ const base=(week*9+d*3)%pool.length;
+ const words=[0,1,2].map(k=>pool[(base+k*7)%pool.length]);
+ const templates=[
+  ["I'd like to understand your key requirements.","我想了解您的关键需求。","把 key requirements 换成 business goals，再说一遍。"],
+  ["Based on your needs, we can recommend a suitable solution.","根据您的需求，我们可以推荐合适的解决方案。","把 suitable solution 换成 practical approach。"],
+  ["Let's review the technical details together.","我们一起检查一下技术细节。","把 technical details 换成 project timeline。"],
+  ["We can help you improve performance and reduce costs.","我们可以帮助您提升性能并降低成本。","把 performance 换成 efficiency。"],
+  ["I'll coordinate with our technical team and get back to you.","我会和我们的技术团队协调，然后回复您。","把 technical team 换成 product team。"],
+  ["Could you share your feedback with us?","您能和我们分享一下反馈吗？","把 feedback 换成 expectations。"],
+  ["Let's agree on the next steps and timeline.","我们来确定下一步行动和时间计划。","把 next steps 换成 project priorities。"]
+ ];
+ return {week,theme,words,phrase:templates[d][0],cn:templates[d][1],challenge:templates[d][2],day:n};
+}
+
+// Free Dictionary API: no API key required. It returns IPA and (when available)
+// pronunciation audio. Prefer US-labelled audio; otherwise use the first available clip.
+const pronunciationCacheKey = 'dailyEnglish365_pronunciation_v2';
+let pronunciationCache = {};
+try { pronunciationCache = JSON.parse(localStorage.getItem(pronunciationCacheKey) || '{}'); } catch(e) {}
+function savePronunciationCache() {
+  try { localStorage.setItem(pronunciationCacheKey, JSON.stringify(pronunciationCache)); } catch(e) {}
+}
+function cleanLookupTokens(term) {
+  return String(term).replace(/[^A-Za-z\s'-]/g, ' ').trim().split(/\s+/).filter(Boolean);
+}
+async function lookupPronunciation(token) {
+  const cacheKey = token.toLowerCase();
+  if (pronunciationCache[cacheKey]) return pronunciationCache[cacheKey];
+  const url = 'https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(token.toLowerCase());
+  const response = await fetch(url, { method: 'GET' });
+  if (!response.ok) throw new Error('Dictionary lookup unavailable');
+  const entries = await response.json();
+  const entry = Array.isArray(entries) ? entries[0] : null;
+  if (!entry) throw new Error('No dictionary entry');
+  const phonetics = entry.phonetics || [];
+  const ipa = entry.phonetic || (phonetics.find(p => p.text)?.text) || '';
+  const withAudio = phonetics.filter(p => p.audio);
+  const usAudio = withAudio.find(p => /(-us\.|_us_|\/us[-_])/i.test(p.audio));
+  const audio = (usAudio || withAudio[0] || {}).audio || '';
+  const result = { ipa, audio: audio ? (audio.startsWith('//') ? 'https:' + audio : audio) : '' };
+  pronunciationCache[cacheKey] = result;
+  savePronunciationCache();
+  return result;
+}
+let activeAudio = null;
+function playWordAudio(word, dictionaryAudio, button) {
+  if (activeAudio) { try { activeAudio.pause(); } catch(e) {} }
+  const sources = [];
+  if (dictionaryAudio) sources.push(dictionaryAudio);
+  // Google Translate's public web TTS endpoint: no key; may be rate-limited and is a fallback only.
+  const googleFallback = 'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en-US&q=' + encodeURIComponent(word);
+  sources.push(googleFallback);
+  let index = 0;
+  const tryNext = () => {
+    if (index >= sources.length) { button.textContent = '发音暂不可用'; return; }
+    const audio = new Audio(sources[index++]);
+    activeAudio = audio;
+    button.textContent = '正在播放…';
+    audio.onended = () => { button.textContent = '▶ 再听一次'; };
+    audio.onerror = () => tryNext();
+    const p = audio.play();
+    if (p && p.catch) p.catch(() => tryNext());
+  };
+  tryNext();
+}
+async function loadWordPronunciation(term, ipaEl, audioEl, statusEl) {
+  const tokens = cleanLookupTokens(term);
+  if (!tokens.length) {
+    statusEl.textContent = '暂时没有音标数据';
+    return;
+  }
+  try {
+    const results = await Promise.all(tokens.map(t => lookupPronunciation(t)));
+    const ipaParts = results.map((r, i) => r.ipa ? (tokens.length > 1 ? tokens[i] + ' ' + r.ipa : r.ipa) : '').filter(Boolean);
+    ipaEl.textContent = ipaParts.length ? ipaParts.join('  ·  ') : '暂未找到音标';
+    const playable = results.map((r, i) => ({...r, token:tokens[i]})).filter(r => r.audio);
+    audioEl.innerHTML = '';
+    tokens.forEach((token, i) => {
+      const item = results[i];
+      const wrap = document.createElement('div');
+      wrap.style.display = 'flex'; wrap.style.alignItems = 'center'; wrap.style.gap = '6px';
+      const btn = document.createElement('button');
+      btn.className = 'speak-btn'; btn.type = 'button'; btn.textContent = '▶ 听 ' + token;
+      btn.onclick = () => playWordAudio(token, item.audio, btn);
+      wrap.appendChild(btn); audioEl.appendChild(wrap);
+    });
+    statusEl.textContent = '点击“听”播放美式发音；词典录音优先，缺失时使用 Google 免费朗读';
+  } catch (error) {
+    ipaEl.textContent = '音标暂时无法加载';
+    statusEl.textContent = '请检查网络后刷新；词典服务暂时不可用';
+  }
+}
+
+function render(){
+ const l=getLesson(day);state.currentDay=day;daySelect.value=day;$('weekTitle').textContent='第 '+(l.week+1)+' 周 · '+l.theme;
+ $('words').innerHTML='';
+ l.words.forEach((w,i)=>{
+  const id=day+'-'+w[0],done=!!state.learned[id],card=document.createElement('div');card.className='card';
+  card.innerHTML='<span class="tag">WORD 0'+(i+1)+'</span><div class="word"></div><div class="meaning"></div><div class="pron-row"><div><div class="pron-label">美式音标 / IPA</div><div class="ipa">正在查询音标…</div></div><div class="pron-audios"></div><span class="pron-loading">正在加载发音…</span></div><p class="example"></p><div class="translation"></div><div class="btns"><button class="btn '+(done?'outline':'primary')+'">'+(done?'已掌握 ✓':'我记住了 ✓')+'</button></div>';
+  card.querySelector('.word').textContent=w[0];card.querySelector('.meaning').textContent=w[1];card.querySelector('.example').textContent=w[2];card.querySelector('.translation').textContent=w[3];
+  card.querySelector('button').onclick=()=>{if(state.learned[id])delete state.learned[id];else state.learned[id]=true;save();render()};
+  $('words').appendChild(card);
+  loadWordPronunciation(w[0], card.querySelector('.ipa'), card.querySelector('.pron-audios'), card.querySelector('.pron-loading'));
+ });
+ $('phrase').textContent=l.phrase;$('phraseCn').textContent=l.cn;$('challenge').textContent=l.challenge;
+ $('finish').textContent=state.completed[day]?'今日已完成 ✓':'完成今日打卡 ✓';
+ updateStats();nextQuiz();
+}
+function updateStats(){
+ const learned=Object.keys(state.learned).length,days=Object.keys(state.completed).length;
+ $('learned').textContent=learned;$('days').textContent=days;$('rDays').textContent=days;$('rWords').textContent=learned;$('rPhrases').textContent=Object.keys(state.phrases).length;
+ let streak=0;for(let n=day;n>=1&&state.completed[n];n--)streak++;
+ $('streak').textContent=streak;$('bar').style.width=(getLesson(day).words.filter(w=>state.learned[day+'-'+w[0]]).length/3*100)+'%';
+ const dates=Object.keys(state.completed).map(Number).sort((a,b)=>b-a).slice(0,12);
+ $('history').innerHTML=dates.length?dates.map(n=>'<div class="history"><span>第 '+n+' 天</span><span style="color:var(--green)">已完成 ✓</span></div>').join(''):'<div class="empty">还没有打卡记录。完成今天的学习，开始积累吧！</div>';
+}
+function finishDay(){
+ const finishedDay=day;
+ state.completed[finishedDay]=true;
+ save();
+ if(finishedDay>=365){ $('finish').textContent='恭喜完成365天课程！'; alert('恭喜你完成365天商务英语学习！'); return; }
+ $('finish').textContent='今日已完成 ✓';
+ const note=document.getElementById('advanceNote');
+ if(note) note.textContent='打卡成功！即将进入第 '+(finishedDay+1)+' 天…';
+ setTimeout(()=>{ day=finishedDay+1; state.currentDay=day; save(); render(); window.scrollTo({top:0,behavior:'smooth'}); },1100);
+}
+function markPhrase(){state.phrases[day]=true;save();alert('很好！今天的口语练习已记录。')}
+function copyPhrase(){const text=$('phrase').textContent;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>alert('英文句子已复制。')).catch(()=>alert(text))}else{alert(text)}}
+function showPanel(id,btn){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');if(id==='record')updateStats()}
+let quizIndex=0;
+function nextQuiz(){
+ const l=getLesson(day),w=l.words[quizIndex%3];quizIndex++;
+ $('quizWord').textContent=w[0];$('feedback').textContent='';
+ const opts=[w[1],l.words[(quizIndex)%3][1],l.words[(quizIndex+1)%3][1]].sort(()=>Math.random()-.5);
+ $('options').innerHTML='';
+ opts.forEach(v=>{let b=document.createElement('button');b.className='option';b.textContent=v;b.onclick=()=>{document.querySelectorAll('.option').forEach(x=>x.disabled=true);let ok=v===w[1];b.classList.add(ok?'good':'bad');$('feedback').textContent=ok?'答对了！继续保持。':'再记一下：'+w[0]+' = '+w[1]};$('options').appendChild(b)});
+}
+daySelect.onchange=()=>{day=Number(daySelect.value);state.currentDay=day;save();render()};
+window.addEventListener('error', function(e){ const w=document.getElementById('words'); if(w && !w.children.length){ w.innerHTML='<div class=\"card\">课程脚本启动失败，请刷新页面；如果仍失败，请联系课程维护者。</div>'; }});
+render();
+</script>
+</body></html>
